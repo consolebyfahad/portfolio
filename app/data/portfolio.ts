@@ -133,7 +133,7 @@ export const experience = [
   {
     title: "Associate Software Engineer",
     company: "Techesthe",
-    period: "2021 – 2025",
+    period: "2023 – 2025",
     description:
       "I shipped client-facing web and mobile features in React and React Native — component work, API screens, performance fixes, and updates from real user feedback.",
     tags: ["React", "React Native", "TypeScript", "Redux", "Expo"],
