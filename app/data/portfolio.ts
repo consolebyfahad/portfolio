@@ -123,14 +123,6 @@ export const projects = [
 
 export const experience = [
   {
-    title: "Senior Software Engineer",
-    company: "Looplex",
-    period: "Present",
-    description:
-      "I build web and mobile products end to end — React and Next.js frontends, Node.js REST APIs, and production deployments for client work.",
-    tags: ["React", "Next.js", "Node.js", "TypeScript", "REST APIs", "Full Stack"],
-  },
-  {
     title: "Software Engineer",
     company: "Axon IT Solutions",
     period: "Present",
